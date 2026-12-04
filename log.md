@@ -22,3 +22,7 @@ Entity-tagged timeline of what HAPPENED, newest-first. Its twin is [[changelog.m
 **What survives the cap, in order.** This file is append-only and never rewritten, while the file it points at is edited. So the pointer holds the truth of NOW and the line holds what was true THEN, and what must survive is what the pointer will not keep: the date and the tag, the VERDICT, the MEASUREMENT, the AUTHORITY, the pointer. The origin story, the enumeration and the proof runs go to the file the line points at. **If the detail has no home, create the home**, a decision file or a project history row, never a longer line.
 
 **This file starts empty and that is correct.** The first line is written by the first bundle that changes something.
+## 2026-12
+
+2026-12-04 | [brain] README says the brain improves itself once a week through the learning chain, each write on the operator's yes -> [[README.md]]
+
